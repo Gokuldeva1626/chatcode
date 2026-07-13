@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChatCode</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="chat.css">
+        
+</head>
+
+<body>
+    <div class="container">
+        <div class="name">
+            <i class="fa-solid fa-user"></i>
+            <input type="text" id="username" placeholder="Enter Name">
+        </div>
+        <div class="top">
+            <button onclick="create()">Create Room</button>
+            
+            <input type="text" id="roomCode" placeholder="Room Code to Join">
+
+            <button onclick="join()">Join</button>
+        </div>
+
+        <div id="roomInfo"> </div>
+
+        <div id="chatBox"> </div>
+        <div id="emojiBox">
+            <span onclick="addEmoji('😀')">😀</span>
+            <span onclick="addEmoji('😂')">😂</span>
+            <span onclick="addEmoji('😍')">😍</span>
+            <span onclick="addEmoji('❤️')">❤️</span>
+            <span onclick="addEmoji('👍')">👍</span>
+            <span onclick="addEmoji('🔥')">🔥</span>
+            <span onclick="addEmoji('😅')">😅</span>
+            <span onclick="addEmoji('🥲')">🥲</span>
+            <span onclick="addEmoji('🤔')">🤔</span>
+            <span onclick="addEmoji('😴')">😴</span>
+            <span onclick="addEmoji('😵‍💫')">😵‍💫</span>
+            <span onclick="addEmoji('🫠')">🫠</span>
+            <span onclick="addEmoji('😈')">😈</span>
+            <span onclick="addEmoji('🙀')">🙀</span>
+            <span onclick="addEmoji('😼')">😼</span>
+
+        </div>
+        <div class="send-area">
+            <input type="text" id="message" placeholder="Type Message">
+
+            <div class="send-area">
+                <button onclick="toggleEmoji()">😊</button>
+            </div>
+
+            <button onclick="send()"><i class="fa-solid fa-paper-plane"></i></button>
+        </div>
+
+    </div>
+
+    <script type="module" src="chat.js">
+
+    </script>
+
+</body>
+
+</html>
